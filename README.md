@@ -10,8 +10,8 @@ The exclusion attaches to the entity, not to the people it employs. Staff of a C
 
 ## How it works
 
-1. **The grant is MIT.** Use, copy, modify, merge, publish, distribute, sublicense, sell - the whole permissive bundle, over code, docs, research, benchmarks, datasets, weights, prompts, and configs.
-2. **Conduct defines who is excluded.** `MITNCAI-1.0` defines a *Closed-Model AI Provider*: any entity that makes or offers closed AI models to third parties, or whose principal business, products, or research is developing AI models that fail the OSAID - on their code, their parameters, or their data information. (A private model inside an unrelated business doesn't count.) Its partners, affiliates, and the machines working for it (crawlers, scrapers, training and distillation pipelines, products, internal models) are excluded with it.
+1. **The grant is MIT.** Use, copy, modify, merge, publish, distribute, sublicense, sell - the whole permissive bundle, over code, docs, research, benchmarks, datasets, weights, prompts, and configs. The patent and trademark position is written down too: a narrow patent grant for using the Work as provided, and the usual reservation of names and marks.
+2. **Conduct defines who is excluded.** `MITNCAI-1.0` defines a *Closed-Model AI Provider*: an entity that owns, controls, or trains a closed AI model and provides it - or access to its inference - to third parties, or whose principal business, products, or research is developing models that fail the OSAID. Merely embedding someone else's model doesn't count. Neither does an incidental private model inside an unrelated business. And a model released under genuinely permissive weights - an *Openly Licensed Model* - counts as open even if it falls short of the full OSAID. A provider's partners, affiliates, and machines (crawlers, scrapers, training and distillation pipelines, products, internal models) are excluded with it.
 3. **The door stays open.** An entity that opens all its models stops being a Closed-Model AI Provider and gains the same MIT rights as everyone else.
 
 ## Who's in, who's out
@@ -19,10 +19,14 @@ The exclusion attaches to the entity, not to the people it employs. Staff of a C
 | Full MIT rights                                         | No rights at all                                                                |
 | ------------------------------------------------------- | ------------------------------------------------------------------------------- |
 | Individuals, researchers, hobbyists                     | Entities that provide even one closed AI model                                  |
-| Businesses running incidental internal models           | Entities whose business is building closed AI models - even ones never released |
-| Entities whose AI systems satisfy the OSAID             | Their affiliates and joint-development partners                                 |
-| Entities with no AI models                              | Their crawlers, pipelines, products, internal models                            |
-| Staff of excluded entities - in their personal projects | Those same staff - when acting for the entity                                   |
+| Apps that merely embed another party's model            | Entities whose business is building closed AI models - even ones never released |
+| Businesses running incidental internal models           | Their affiliates and joint-development partners                                 |
+| Providers of genuinely open-weight models               | Their crawlers, pipelines, products, internal models                            |
+| Entities whose AI systems satisfy the OSAID             | Those same staff - when acting for the entity                                   |
+| Entities with no AI models                              |                                                                                 |
+| Staff of excluded entities - in their personal projects |                                                                                 |
+
+Edge cases are covered too: the copyright holder can grant written, scoped exceptions - for a one-off PR or a specific research use - without weakening the exclusion for anyone else (Section 2(k)).
 
 ## The point
 
