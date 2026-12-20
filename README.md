@@ -65,53 +65,18 @@ Publicly licensed work is absorbed by proprietary AI models, while contributing 
    ```markdown
    [![License: MITNCAI-1.0](https://img.shields.io/badge/License-MITNCAI--1.0-red.svg)](https://github.com/farawaystar/mitncai/blob/main/LICENSE)
    ```
-5. **Crawler rules (optional).** For self-hosted sites and docs - `robots.txt` has no effect on GitHub-hosted repos:
+5. **Crawler rules (optional).** This repo's [`robots.txt`](robots.txt) records the license's text-and-data-mining opt-out as a machine-readable signal: TDM is reserved against Excluded Parties only (Section 2(i)), and expressly not against anyone else. Copy it to the root of any site you publish and set `tdm-policy` to the raw URL of your `LICENSE`.
 
-   ```text
-   # Anthropic
-   User-agent: ClaudeBot
-   User-agent: Claude-Web
-   User-agent: Claude-User
-   User-agent: Claude-SearchBot
-   User-agent: anthropic-ai
-   Disallow: /
+   These files only work at a host's origin root (`https://example.org/robots.txt`). They have no effect on GitHub-hosted repos, and none on a GitHub Pages *project* site (`user.github.io/repo/`) - they become effective on a user site (`user.github.io/`) or a custom domain root.
 
-   # OpenAI
-   User-agent: GPTBot
-   User-agent: OAI-SearchBot
-   User-agent: ChatGPT-User
-   Disallow: /
-
-   # Google
-   User-agent: Google-Extended
-   User-agent: Google-CloudVertexBot
-   Disallow: /
-
-   # Meta
-   User-agent: Meta-ExternalAgent
-   User-agent: FacebookBot
-   Disallow: /
-
-   # Others
-   User-agent: Applebot-Extended
-   User-agent: Amazonbot
-   User-agent: PerplexityBot
-   User-agent: Perplexity-User
-   User-agent: MistralAI-User
-   User-agent: cohere-training-data-crawler
-   User-agent: Bytespider
-   User-agent: CCBot
-   Disallow: /
-   ```
-
-   Drop the `*-User` agents (ChatGPT-User, Claude-User, Perplexity-User, MistralAI-User) if you still want people to fetch your pages through their assistants - those fire per user request, not in bulk crawling.
+   Add `Disallow: /` under the excluded-agents group if you want those crawlers blocked from fetching entirely, not just reserved from mining. And drop the `*-User` agents (ChatGPT-User, Claude-User, Perplexity-User, MistralAI-User) if you still want people fetching your pages through their assistants - those fire per user request, not in bulk crawling.
 
 ## Honest caveats
 
 - **Not OSI-approved.** The Open Source Definition forbids restrictions on persons or fields of endeavor, so this is source-available, not open source. GitHub will show `Other`.
 - **Relicense only what you own.** Don't apply it over third-party code or strip existing MIT/Apache/BSD/GPL notices. Anything you already published under another license stays under it - new terms apply going forward.
 - **Some registries will reject it.** Indexes that only accept OSI-approved licenses - JSR (Deno) is the notable one - won't host a `LicenseRef-MITNCAI-1.0` package at all. npm, PyPI, and crates.io accept it via the fields above.
-- **No license enforces itself.** The EU text-and-data-mining opt-out helps under Article 4(3) of the DSM Directive; everywhere else, policing violations is on you.
+- **No license enforces itself.** The EU text-and-data-mining opt-out helps under Article 4(3) of the DSM Directive; everywhere else, policing violations is on you. The TDM signal in `robots.txt` is a convention, not a license term - the operative reservation is Section 2 of `LICENSE`, and a crawler that ignores the file is still bound by it.
 - **Not legal advice.** Provided as-is - talk to a lawyer for anything that matters.
 
 ## License

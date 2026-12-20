@@ -1,3 +1,34 @@
+# MITNCAI-1.0 - text and data mining is reserved against Excluded
+# Parties only. All other parties have the permissions in LICENSE.
+# Policy: https://raw.githubusercontent.com/farawaystar/mitncai/main/LICENSE
+
+# Default: no reservation. Non-Excluded Parties have an express grant.
 User-agent: *
+tdm-reservation: 0
+tdm-policy: https://raw.githubusercontent.com/farawaystar/mitncai/main/LICENSE
+
+# Closed-model providers' crawlers: TDM reserved (Section 2(i)).
+# Drop the *-User agents if you want people fetching pages through
+# their assistants - those fire per user request, not in bulk.
+User-agent: ClaudeBot
+User-agent: Claude-Web
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: anthropic-ai
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Google-Extended
+User-agent: Google-CloudVertexBot
+User-agent: Meta-ExternalAgent
+User-agent: FacebookBot
+User-agent: Applebot-Extended
+User-agent: Amazonbot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: MistralAI-User
+User-agent: cohere-training-data-crawler
+User-agent: Bytespider
+User-agent: CCBot
 tdm-reservation: 1
-tdm-policy: https://github.com/farawaystar/mitncai/blob/main/LICENSE
+tdm-policy: https://raw.githubusercontent.com/farawaystar/mitncai/main/LICENSE
