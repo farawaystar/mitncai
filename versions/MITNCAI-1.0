@@ -13,8 +13,9 @@ and/or sell copies of the Work, and to permit persons to whom the Work
 is furnished to do so, subject to the following conditions:
 
 1. NOTICE AND FLOW-DOWN.
-   The above copyright notice, this permission notice, and Section 2
-   (CLOSED-MODEL AI EXCLUSION) shall be included in all copies or
+   The above copyright notice, this permission notice, and the
+   complete text of Section 2 (CLOSED-MODEL AI EXCLUSION AND
+   RESERVATION OF RIGHTS) shall be included in all copies or
    substantial portions of the Work. Any redistribution, sublicense,
    or derivative work (including trained weights, datasets, or
    benchmarks derived from the Work) must remain subject to Section 2.
@@ -23,11 +24,11 @@ is furnished to do so, subject to the following conditions:
 2. CLOSED-MODEL AI EXCLUSION AND RESERVATION OF RIGHTS.
    This Section 2 is a limitation on the scope of the license grant and
    an express reservation of all rights against Excluded Parties,
-   including an express machine-readable and contractual opt-out from
-   text and data mining (including under Article 4(3) of EU Directive
-   2019/790 and equivalent laws worldwide). No license, permission, or
-   right of any kind under copyright, patent, or otherwise is granted
-   to any Excluded Party.
+   including an express contractual opt-out from text and data mining
+   (including under Article 4(3) of EU Directive 2019/790 and
+   equivalent laws worldwide). No license, permission, or right of any
+   kind under copyright, patent, or otherwise is granted to any
+   Excluded Party.
 
    (a) "AI Model" means any machine-learning model or model-based
        system, including its architecture, parameters or weights,
@@ -36,11 +37,11 @@ is furnished to do so, subject to the following conditions:
        other output.
 
    (b) "Closed-Model AI Provider" means any person or entity that, at
-       any time while this license is in effect:
-       (i)   makes available, offers, sells, or otherwise provides to
-             any third party any AI Model - including access to its
-             inference, weights, or parameters - that is not an Open
-             Source AI System; or
+       any time:
+       (i)   owns, controls, trains, fine-tunes, or is responsible for
+             an AI Model that is not an Open Source AI System, and
+             makes that AI Model, or access to its inference, weights,
+             or parameters, available to any third party; or
        (ii)  develops, trains, fine-tunes, or operates AI Models that
              are not Open Source AI Systems, where such activity
              constitutes a principal part of its business, products,
@@ -51,16 +52,36 @@ is furnished to do so, subject to the following conditions:
        AI Models - where developing or providing AI Models is not a
        principal activity of the person or entity and no AI Model is
        provided to any third party - does not make a person or entity
-       a Closed-Model AI Provider.
+       a Closed-Model AI Provider. For the avoidance of doubt, a
+       person or entity that merely uses or embeds an AI Model
+       supplied by another party, without owning, controlling,
+       training, or fine-tuning that AI Model, is not a Closed-Model
+       AI Provider under clause (i). Likewise, a person or entity that
+       provides only general-purpose computing or hosting
+       infrastructure, and that does not itself own, control, train,
+       or fine-tune an AI Model of the kind described above, is not a
+       Closed-Model AI Provider. For the purposes of clauses (i) and
+       (ii), an AI Model that is an Openly Licensed Model is treated
+       as if it were an Open Source AI System.
 
    (c) "Open Source AI System" means an AI system that satisfies the
        Open Source AI Definition 1.0 published by the Open Source
-       Initiative on 28 October 2024, or any later version, in respect
-       of its code, model parameters and data information. A system
-       does not qualify if any material component is withheld, or is
-       licensed on terms that restrict use, modification, or
-       redistribution, including any restriction based on the identity
-       of the user, the field of use, or commercial use.
+       Initiative on 28 October 2024 in respect of its code, model
+       parameters and data information. A system does not qualify if
+       any material component is withheld, or is licensed on terms
+       that restrict use, modification, or redistribution, including
+       any restriction based on the identity of the user, the field
+       of use, or commercial use.
+
+       "Openly Licensed Model" means an AI Model in respect of which
+       its provider makes the model parameters generally available to
+       the public under a license that permits any person to use,
+       copy, modify, and redistribute those parameters, and outputs
+       derived from them, for any purpose, without restriction based
+       on the identity of the user, the field of use, or commercial
+       use. A model is not an Openly Licensed Model if its license
+       imposes a usage threshold, a list of prohibited uses, or a
+       restriction on competing use.
 
    (d) "Affiliate" means any entity that controls, is controlled by, or
        is under common control with another entity, where "control"
@@ -80,7 +101,11 @@ is furnished to do so, subject to the following conditions:
        (ii)  any Partner or Affiliate of a Closed-Model AI Provider;
        (iii) any officer, director, employee, contractor, or agent of
              any of the foregoing, when acting for, on behalf of, or at
-             the direction of any of the foregoing; and
+             the direction of any of the foregoing (this clause does
+             not apply to an individual acting solely in a personal
+             capacity, using only their own equipment and accounts,
+             and not disclosing or drawing on any information obtained
+             in the course of their role with an Excluded Party); and
        (iv)  any crawler, scraper, training pipeline, evaluation
              harness, model, product, service, or automated system
              owned, operated, or controlled by any of the foregoing,
@@ -122,8 +147,20 @@ is furnished to do so, subject to the following conditions:
 
    (j) Change of Status. An entity ceases to be an Excluded Party
        prospectively, from the date it no longer meets any of the
-       definitions above. This does not revive rights for any act that
-       occurred while it was an Excluded Party.
+       definitions above. Rights lawfully exercised before an entity
+       becomes an Excluded Party are not affected by the change of
+       status, but no further access to, copying, modification,
+       distribution, or other use of the Work may occur while the
+       entity remains an Excluded Party. This does not revive rights
+       for any act that occurred while it was an Excluded Party.
+
+   (k) Additional Permissions. The copyright holder may permit any
+       person or entity to use the Work on terms that differ from
+       this license, or may accept a contribution from an Excluded
+       Party. Such permission is effective only if in writing, is
+       limited to the purposes and period stated in it, and does not
+       grant any right to, or waive Section 2 in respect of, any other
+       person or entity.
 
 3. DISCLAIMER.
    THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
@@ -133,3 +170,17 @@ is furnished to do so, subject to the following conditions:
    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
    OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+   NO PATENT OR TRADEMARK LICENSE. Except as expressly stated in this
+   license, no patent right is granted under this license. To the
+   extent that any patent claim is necessarily infringed by using the
+   Work as provided, a non-Excluded Party receives a non-exclusive,
+   royalty-free patent license limited to such use, which terminates
+   on the same terms as the copyright license in Section 2(i).
+   Nothing in this license grants any right to use the trade names,
+   trademarks, service marks, or product names of the copyright
+   holder or any contributor, except for reasonable and customary use
+   in describing the origin of the Work and reproducing the notice
+   required by Section 1. The copyright holder makes no
+   representation that the Work does not infringe the rights of any
+   third party.
