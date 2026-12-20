@@ -1,0 +1,115 @@
+# MIT + NO CLOSED AI License (`MITNCAI-1.0`)
+
+[![License: MITNCAI-1.0](https://img.shields.io/badge/License-MITNCAI--1.0-red.svg)](LICENSE)
+
+**Open terms for everyone - except to entities that keep their AI models closed.**
+
+`MITNCAI-1.0` is a source-available license that keeps everything people love about MIT - use it, fork it, ship it, sell it - while denying all rights to entities that provide closed AI models, or make building them their business - "closed" meaning models that fail the [Open Source AI Definition](https://opensource.org/ai) (OSAID).
+
+The exclusion attaches to the entity, not to the people it employs. Staff of a Closed-Model AI Provider may continue to use, modify, and redistribute the work in their own projects. They are excluded solely while acting for, on behalf of, or at the direction of the entity.
+
+## How it works
+
+1. **The grant is MIT.** Use, copy, modify, merge, publish, distribute, sublicense, sell - the whole permissive bundle, over code, docs, research, benchmarks, datasets, weights, prompts, and configs.
+2. **Conduct defines who is excluded.** `MITNCAI-1.0` defines a *Closed-Model AI Provider*: any entity that makes or offers closed AI models to third parties, or whose principal business, products, or research is developing AI models that fail the OSAID - on their code, their parameters, or their data information. (A private model inside an unrelated business doesn't count.) Its partners, affiliates, and the machines working for it (crawlers, scrapers, training and distillation pipelines, products, internal models) are excluded with it.
+3. **The door stays open.** An entity that opens all its models stops being a Closed-Model AI Provider and gains the same MIT rights as everyone else.
+
+## Who's in, who's out
+
+| Full MIT rights                                         | No rights at all                                                                |
+| ------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Individuals, researchers, hobbyists                     | Entities that provide even one closed AI model                                  |
+| Businesses running incidental internal models           | Entities whose business is building closed AI models - even ones never released |
+| Entities whose AI systems satisfy the OSAID             | Their affiliates and joint-development partners                                 |
+| Entities with no AI models                              | Their crawlers, pipelines, products, internal models                            |
+| Staff of excluded entities - in their personal projects | Those same staff - when acting for the entity                                   |
+
+## The point
+
+Publicly licensed work is absorbed by proprietary AI models, while contributing nothing back to the public that helped produce it. `MITNCAI-1.0` restores symmetry: openness for openness. Any entity can qualify the moment its AI models meet the Open Source AI Definition.
+
+## Adopt it
+
+1. **Copy [`LICENSE`](LICENSE)** into your repo root and set the copyright line:
+
+   ```bash
+   tmp=$(mktemp) && \
+     curl -fsSL https://raw.githubusercontent.com/farawaystar/mitncai/main/LICENSE -o "$tmp" && \
+     python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace("Copyright (c) 2026 farawaystar", f"Copyright (c) 2026 {sys.argv[2]}", 1))' "$tmp" "YOUR NAME" && \
+     chmod 644 "$tmp" && \
+     mv "$tmp" LICENSE
+   ```
+2. **Mark your source files (optional).** A one-line SPDX header in each file's comment syntax - the REUSE convention:
+
+   ```text
+   SPDX-License-Identifier: LicenseRef-MITNCAI-1.0
+   ```
+3. **Set package metadata.** The SPDX expression is `LicenseRef-MITNCAI-1.0` - never bare `MITNCAI-1.0` in SPDX-validated fields:
+
+   | Ecosystem                            | Setting                                                                                          |
+   | ------------------------------------ | ------------------------------------------------------------------------------------------------ |
+   | npm / Node (`package.json`)        | `"license": "SEE LICENSE IN LICENSE"`                                                          |
+   | Rust (`Cargo.toml`)                | `license-file = "LICENSE"` *(remove any `license =` key - the two are mutually exclusive)* |
+   | Python (`pyproject.toml`, PEP 639) | `license = "LicenseRef-MITNCAI-1.0"` + `license-files = ["LICENSE"]`                         |
+   | Go (`go.mod`)                      | No license field exists - the `LICENSE` file itself is the mechanism                           |
+   | Java / JVM (`pom.xml`)             | `<licenses><license><name>MITNCAI-1.0</name><url>LICENSE</url></license></licenses>`           |
+   | Ruby (`*.gemspec`)                 | `spec.license = "LicenseRef-MITNCAI-1.0"`                                                      |
+   | .NET (`*.csproj`)                  | `<PackageLicenseFile>LICENSE</PackageLicenseFile>` *(and include the file in the package)*   |
+   | PHP (`composer.json`)              | `"license": "LicenseRef-MITNCAI-1.0"`                                                          |
+4. **Badge (optional):**
+
+   ```markdown
+   [![License: MITNCAI-1.0](https://img.shields.io/badge/License-MITNCAI--1.0-red.svg)](https://github.com/farawaystar/mitncai/blob/main/LICENSE)
+   ```
+5. **Crawler rules (optional).** For self-hosted sites and docs - `robots.txt` has no effect on GitHub-hosted repos:
+
+   ```text
+   # Anthropic
+   User-agent: ClaudeBot
+   User-agent: Claude-Web
+   User-agent: Claude-User
+   User-agent: Claude-SearchBot
+   User-agent: anthropic-ai
+   Disallow: /
+
+   # OpenAI
+   User-agent: GPTBot
+   User-agent: OAI-SearchBot
+   User-agent: ChatGPT-User
+   Disallow: /
+
+   # Google
+   User-agent: Google-Extended
+   User-agent: Google-CloudVertexBot
+   Disallow: /
+
+   # Meta
+   User-agent: Meta-ExternalAgent
+   User-agent: FacebookBot
+   Disallow: /
+
+   # Others
+   User-agent: Applebot-Extended
+   User-agent: Amazonbot
+   User-agent: PerplexityBot
+   User-agent: Perplexity-User
+   User-agent: MistralAI-User
+   User-agent: cohere-training-data-crawler
+   User-agent: Bytespider
+   User-agent: CCBot
+   Disallow: /
+   ```
+
+   Drop the `*-User` agents (ChatGPT-User, Claude-User, Perplexity-User, MistralAI-User) if you still want people to fetch your pages through their assistants - those fire per user request, not in bulk crawling.
+
+## Honest caveats
+
+- **Not OSI-approved.** The Open Source Definition forbids restrictions on persons or fields of endeavor, so this is source-available, not open source. GitHub will show `Other`.
+- **Relicense only what you own.** Don't apply it over third-party code or strip existing MIT/Apache/BSD/GPL notices. Anything you already published under another license stays under it - new terms apply going forward.
+- **Some registries will reject it.** Indexes that only accept OSI-approved licenses - JSR (Deno) is the notable one - won't host a `LicenseRef-MITNCAI-1.0` package at all. npm, PyPI, and crates.io accept it via the fields above.
+- **No license enforces itself.** The EU text-and-data-mining opt-out helps under Article 4(3) of the DSM Directive; everywhere else, policing violations is on you.
+- **Not legal advice.** Provided as-is - talk to a lawyer for anything that matters.
+
+## License
+
+This repository is itself licensed under [`MITNCAI-1.0`](LICENSE).
