@@ -21,9 +21,9 @@ conditions:
    complete text of this license (including Section 2, CLOSED-MODEL AI
    EXCLUSION AND RESERVATION OF RIGHTS, and Section 3) must accompany
    every copy of the Work, in whole or in substantial part. Any
-   redistribution, sublicense, or derivative work (including trained
-   weights, datasets, or
-   benchmarks derived from the Work) remains subject to Section 2.
+   redistribution, sublicense, or derivative work (including
+   trained weights, datasets, or benchmarks derived from the Work)
+   remains subject to Section 2.
    A license or sublicense purporting to grant rights to an Excluded
    Party is void.
 
@@ -117,10 +117,11 @@ conditions:
              harness, model, product, service, or automated system
              owned, operated, or controlled by any of the foregoing,
              to the extent operating for its benefit.
-       "Non-Excluded Party" means any person or entity that is not an
+
+   (h) "Non-Excluded Party" means any person or entity that is not an
        Excluded Party.
 
-   (h) Reserved Uses. As against any Excluded Party, all rights are
+   (i) Reserved Uses. As against any Excluded Party, all rights are
        reserved in respect of the Work - whether in whole or in part,
        and whatever its form (source code, research, prose,
        documentation, benchmarks, datasets, weights, prompts,
@@ -134,7 +135,7 @@ conditions:
        research, safety or alignment evaluation, commercial products,
        or internal research.
 
-   (i) Onward Supply; Independent Licensees. A licensee must not
+   (j) Onward Supply; Independent Licensees. A licensee must not
        sublicense, transfer, sell, or knowingly supply the Work - or
        any derivative work, dataset, or weights derived from it - to
        an Excluded Party. Publishing the Work on a public repository
@@ -145,10 +146,10 @@ conditions:
        right to retain, train on, evaluate on, distill from, or
        otherwise use the Work.
 
-   (j) Termination, Cure, and Severability. Breach of any term of
+   (k) Termination, Cure, and Severability. Breach of any term of
        this license ends the breaching party's rights under this
-       license automatically, leaving the
-       rights of compliant downstream recipients untouched. A
+       license automatically, leaving the rights of compliant
+       downstream recipients untouched. A
        licensee that remedies an unintentional breach within 30 days
        of written notice from a copyright holder has its rights
        reinstated. Should any part of Section 2 prove unenforceable,
@@ -156,16 +157,17 @@ conditions:
        Party to the maximum extent the law permits, and the remaining
        provisions stay in force.
 
-   (k) Change of Status. An entity ceases to be an Excluded Party
+   (l) Change of Status. An entity ceases to be an Excluded Party
        prospectively, from the date it no longer meets any of the
        definitions above. Acts lawfully done before an entity becomes
        an Excluded Party are not affected by the change of status,
        but no further access to, copying, modification, distribution,
-       or other use of the Work may occur while the
-       entity remains an Excluded Party. This does not revive rights
-       for any act that occurred while it was an Excluded Party.
+       or other use of the Work may occur
+       while the entity remains an Excluded Party. This does not
+       revive rights for any act that occurred while it was an
+       Excluded Party.
 
-   (l) Additional Permissions. A copyright holder may permit any
+   (m) Additional Permissions. A copyright holder may permit any
        person or entity to use the Work on terms that differ from
        this license, or may accept a contribution from an Excluded
        Party. Such permission is effective only if in writing, is
@@ -194,7 +196,7 @@ conditions:
    Work, in each case as provided under this license, that holder or
    contributor grants each Non-Excluded Party a non-exclusive,
    royalty-free patent license limited to such use, which terminates
-   on the same terms as the copyright license under Section 2(j). If a
+   on the same terms as the copyright license under Section 2(k). If a
    Non-Excluded Party brings or maintains a patent claim alleging
    that the Work, or a contribution within it, infringes a patent,
    any patent license granted to that party under this license ends

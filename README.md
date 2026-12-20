@@ -26,7 +26,7 @@ The exclusion attaches to the entity, not to the people it employs. Staff of a C
 | Entities with no AI models                              |                                                                                 |
 | Staff of excluded entities - in their personal projects |                                                                                 |
 
-Edge cases are covered too: the copyright holder can grant written, scoped exceptions - for a one-off PR or a specific research use - without weakening the exclusion for anyone else (Section 2(l)).
+Edge cases are covered too: the copyright holder can grant written, scoped exceptions - for a one-off PR or a specific research use - without weakening the exclusion for anyone else (Section 2(m)).
 
 ## The point
 
